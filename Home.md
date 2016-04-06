@@ -1,4 +1,5 @@
-This is Q & A session of pragramming practice where the questions are uploaded in http://topcoder.com<br>
-Personally I would like to share my code and your thoughts and criticisms are welcomed.
+The aim of this repository is to programme and to discuss efficient bugless code as possible.
 
-Please note that as the site does not require the main function, it is ignored in the source.
+The problem is stated on the web http://topcoder.com and any of your thoughts and criticisms are welcomed.
+
+Please note that main function is ignored. (The site does not require main function).
